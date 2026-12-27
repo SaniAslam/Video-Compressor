@@ -1,0 +1,24 @@
+﻿V-COMP - VERSION PORTABLE WINDOWS x64
+
+UTILISATION
+1. Gardez V-COMP.exe et le dossier ffmpeg ensemble.
+2. Lancez V-COMP.exe.
+3. Aucun Rust ni FFmpeg prÃ©installÃ© n'est requis sur le PC cible.
+
+CONTENU
+- V-COMP.exe : l'application
+- ffmpeg\ffmpeg.exe : encodage vidÃ©o
+- ffmpeg\ffprobe.exe : lecture des informations vidÃ©o
+- autres fichiers de ffmpeg\ : Ã©ventuelles DLL nÃ©cessaires Ã  FFmpeg
+
+COMPATIBILITE
+Cette archive est compilÃ©e pour Windows x64 (Windows 10/11). Elle n'est pas
+une version macOS, Linux, Windows 32 bits ou ARM64 native.
+
+LICENCE FFmpeg
+V-COMP utilise FFmpeg et l'encodeur libx264. Les conditions de redistribution
+dÃ©pendent prÃ©cisÃ©ment de la configuration de la compilation FFmpeg fournie.
+Avant de partager cette archive, consultez la licence et les obligations de
+redistribution de la version FFmpeg utilisÃ©e : https://ffmpeg.org/legal.html
+Conservez les notices de licence et les sources correspondantes exigÃ©es par
+la licence de cette compilation.
